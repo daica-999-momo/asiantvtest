@@ -1,152 +1,141 @@
-2026-12-05 17:39:11,536 - INFO - ================================================================================
-2026-12-05 17:39:11,536 - INFO - IPTV GENERATOR - SMART GEO-DETECTION (works from ANY GitHub location)
-2026-12-05 17:39:11,536 - INFO - ================================================================================
-2026-12-05 17:39:11,536 - INFO - Detection methods:
-2026-12-05 17:39:11,536 - INFO -   1. CDN Provider Analysis (CloudFlare, Akamai, Asian CDNs...)
-2026-12-05 17:39:11,536 - INFO -   2. IP Address Pattern Matching (Asian IP ranges)
-2026-12-05 17:39:11,536 - INFO -   3. Hosting Provider Detection (DigitalOcean SG, AWS Asia...)
-2026-12-05 17:39:11,536 - INFO -   4. Domain TLD Analysis (.vn, .sg, .th...)
-2026-12-05 17:39:11,536 - INFO - 
-2026-12-05 17:39:11,536 - INFO - ✓ No ping dependency - works from US/EU GitHub servers
-2026-12-05 17:39:11,536 - INFO - ✓ Optimized for Vietnam users regardless of runner location
-2026-12-05 17:39:11,537 - INFO - ================================================================================
-2026-12-05 17:39:11,537 - INFO - 
+2026-12-06 01:59:22,317 - INFO - ================================================================================
+2026-12-06 01:59:22,317 - INFO - IPTV GENERATOR - SMART GEO-DETECTION (works from ANY GitHub location)
+2026-12-06 01:59:22,317 - INFO - ================================================================================
+2026-12-06 01:59:22,317 - INFO - Detection methods:
+2026-12-06 01:59:22,317 - INFO -   1. CDN Provider Analysis (CloudFlare, Akamai, Asian CDNs...)
+2026-12-06 01:59:22,317 - INFO -   2. IP Address Pattern Matching (Asian IP ranges)
+2026-12-06 01:59:22,317 - INFO -   3. Hosting Provider Detection (DigitalOcean SG, AWS Asia...)
+2026-12-06 01:59:22,317 - INFO -   4. Domain TLD Analysis (.vn, .sg, .th...)
+2026-12-06 01:59:22,317 - INFO - 
+2026-12-06 01:59:22,318 - INFO - ✓ No ping dependency - works from US/EU GitHub servers
+2026-12-06 01:59:22,318 - INFO - ✓ Optimized for Vietnam users regardless of runner location
+2026-12-06 01:59:22,318 - INFO - ================================================================================
+2026-12-06 01:59:22,318 - INFO - 
 [1/3] FETCHING SOURCES
-2026-12-05 17:39:11,537 - INFO - --------------------------------------------------------------------------------
-2026-12-05 17:39:11,537 - INFO - Fetching: https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u
-2026-12-05 17:39:11,544 - INFO - Fetching: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
-2026-12-05 17:39:11,544 - INFO - Fetching: https://iptv-org.github.io/iptv/index.m3u
-2026-12-05 17:39:11,544 - INFO - Fetching: https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
-2026-12-05 17:39:11,545 - INFO - Fetching: https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u
-2026-12-05 17:39:11,545 - INFO - Fetching: https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u
-2026-12-05 17:39:11,545 - INFO - Fetching: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
-2026-12-05 17:39:11,545 - INFO - Fetching: https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u
-2026-12-05 17:39:11,546 - INFO - Fetching: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
-2026-12-05 17:39:11,546 - INFO - Fetching: https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u
-2026-12-05 17:39:11,546 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8
-2026-12-05 17:39:11,546 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8
-2026-12-05 17:39:11,546 - INFO - Fetching: https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u
-2026-12-05 17:39:11,547 - INFO - Fetching: https://raw.githubusercontent.com/AzeemHadzrie/iptv-asia/refs/heads/main/iptv_asia.m3u
-2026-12-05 17:39:11,547 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/singapore.m3u
-2026-12-05 17:39:11,547 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/sinetron.m3u
-2026-12-05 17:39:11,547 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/playlist.m3u
-2026-12-05 17:39:11,547 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/malaysia.m3u
-2026-12-05 17:39:11,548 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/korea.m3u
-2026-12-05 17:39:11,548 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/japan.m3u
-2026-12-05 17:39:11,548 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/international.m3u
-2026-12-05 17:39:11,548 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/indonesia.m3u
-2026-12-05 17:39:11,548 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/asia.m3u
-2026-12-05 17:39:11,548 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/index.m3u
-2026-12-05 17:39:11,548 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/my.m3u
-2026-12-05 17:39:11,549 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/id.m3u
-2026-12-05 17:39:11,549 - INFO - Fetching: https://raw.githubusercontent.com/est8survey/Asia_IPTV_Astro_Combined.m3u/refs/heads/main/Asia_IPTV_Astro_Combined.m3u
-2026-12-05 17:39:11,549 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u
-2026-12-05 17:39:11,549 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u
-2026-12-05 17:39:11,549 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u
-2026-12-05 17:39:11,549 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u
-2026-12-05 17:39:11,592 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:39:11,592 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:39:11,592 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:39:11,593 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:50:45,881 - INFO - ✓ 11474 channels from https://iptv-org.github.io/iptv/index.m3u
-2026-12-05 17:50:45,890 - ERROR - Error: https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8 - 
-2026-12-05 17:50:45,890 - ERROR - Error: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u - 
-2026-12-05 17:50:45,890 - ERROR - Error: https://raw.githubusercontent.com/AzeemHadzrie/iptv-asia/refs/heads/main/iptv_asia.m3u - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/sinetron.m3u - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/singapore.m3u - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8 - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8 - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u - 
-2026-12-05 17:50:45,891 - ERROR - Error: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8 - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/index.m3u - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/est8survey/Asia_IPTV_Astro_Combined.m3u/refs/heads/main/Asia_IPTV_Astro_Combined.m3u - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/id.m3u - 
-2026-12-05 17:50:45,892 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/my.m3u - 
-2026-12-05 17:50:45,893 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/asia.m3u - 
-2026-12-05 17:50:45,893 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/indonesia.m3u - 
-2026-12-05 17:50:45,893 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/international.m3u - 
-2026-12-05 17:50:45,893 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/japan.m3u - 
-2026-12-05 17:50:45,893 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/korea.m3u - 
-2026-12-05 17:50:45,893 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/malaysia.m3u - 
-2026-12-05 17:50:45,893 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/playlist.m3u - 
-2026-12-05 17:50:45,895 - INFO - 
-Total channels fetched: 11474
-2026-12-05 17:50:45,896 - INFO - After quality pre-filter: 6510
-2026-12-05 17:50:45,896 - INFO - 
+2026-12-06 01:59:22,318 - INFO - --------------------------------------------------------------------------------
+2026-12-06 01:59:22,318 - INFO - Fetching: https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u
+2026-12-06 01:59:22,328 - INFO - Fetching: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
+2026-12-06 01:59:22,328 - INFO - Fetching: https://iptv-org.github.io/iptv/index.m3u
+2026-12-06 01:59:22,328 - INFO - Fetching: https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+2026-12-06 01:59:22,329 - INFO - Fetching: https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u
+2026-12-06 01:59:22,329 - INFO - Fetching: https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u
+2026-12-06 01:59:22,329 - INFO - Fetching: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
+2026-12-06 01:59:22,329 - INFO - Fetching: https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u
+2026-12-06 01:59:22,330 - INFO - Fetching: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
+2026-12-06 01:59:22,330 - INFO - Fetching: https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u
+2026-12-06 01:59:22,330 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8
+2026-12-06 01:59:22,330 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8
+2026-12-06 01:59:22,330 - INFO - Fetching: https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u
+2026-12-06 01:59:22,330 - INFO - Fetching: https://raw.githubusercontent.com/AzeemHadzrie/iptv-asia/refs/heads/main/iptv_asia.m3u
+2026-12-06 01:59:22,331 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/singapore.m3u
+2026-12-06 01:59:22,331 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/sinetron.m3u
+2026-12-06 01:59:22,331 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/playlist.m3u
+2026-12-06 01:59:22,331 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/malaysia.m3u
+2026-12-06 01:59:22,331 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/korea.m3u
+2026-12-06 01:59:22,331 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/japan.m3u
+2026-12-06 01:59:22,332 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/international.m3u
+2026-12-06 01:59:22,332 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/indonesia.m3u
+2026-12-06 01:59:22,332 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/asia.m3u
+2026-12-06 01:59:22,332 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/index.m3u
+2026-12-06 01:59:22,332 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/my.m3u
+2026-12-06 01:59:22,332 - INFO - Fetching: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/id.m3u
+2026-12-06 01:59:22,332 - INFO - Fetching: https://raw.githubusercontent.com/est8survey/Asia_IPTV_Astro_Combined.m3u/refs/heads/main/Asia_IPTV_Astro_Combined.m3u
+2026-12-06 01:59:22,333 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u
+2026-12-06 01:59:22,333 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u
+2026-12-06 01:59:22,333 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u
+2026-12-06 01:59:22,333 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u
+2026-12-06 01:59:22,409 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 01:59:22,410 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 01:59:22,410 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 01:59:22,410 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 02:02:42,397 - INFO - ✓ 2181 channels from https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+2026-12-06 02:02:42,405 - ERROR - Error: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8 - 
+2026-12-06 02:02:42,405 - ERROR - Error: https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u - 
+2026-12-06 02:02:42,405 - ERROR - Error: https://iptv-org.github.io/iptv/index.m3u - 
+2026-12-06 02:02:42,406 - ERROR - Error: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u - 
+2026-12-06 02:02:42,406 - ERROR - Error: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8 - 
+2026-12-06 02:02:42,406 - ERROR - Error: https://raw.githubusercontent.com/AzeemHadzrie/iptv-asia/refs/heads/main/iptv_asia.m3u - 
+2026-12-06 02:02:42,406 - ERROR - Error: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u - 
+2026-12-06 02:02:42,406 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/singapore.m3u - 
+2026-12-06 02:02:42,407 - ERROR - Error: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8 - 
+2026-12-06 02:02:42,407 - ERROR - Error: https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u - 
+2026-12-06 02:02:42,407 - ERROR - Error: https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u - 
+2026-12-06 02:02:42,407 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/sinetron.m3u - 
+2026-12-06 02:02:42,407 - ERROR - Error: https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u - 
+2026-12-06 02:02:42,407 - ERROR - Error: https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u - 
+2026-12-06 02:02:42,407 - ERROR - Error: https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/index.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/est8survey/Asia_IPTV_Astro_Combined.m3u/refs/heads/main/Asia_IPTV_Astro_Combined.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/id.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/channels/my.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/asia.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/indonesia.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/international.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/japan.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/korea.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/malaysia.m3u - 
+2026-12-06 02:02:42,408 - ERROR - Error: https://raw.githubusercontent.com/haqem/iptv-malaysia/refs/heads/main/playlist.m3u - 
+2026-12-06 02:02:42,409 - INFO - 
+Total channels fetched: 2181
+2026-12-06 02:02:42,409 - INFO - After quality pre-filter: 1510
+2026-12-06 02:02:42,409 - INFO - 
 📊 GEO-DETECTION ANALYSIS:
-2026-12-05 17:50:45,896 - INFO - --------------------------------------------------------------------------------
-2026-12-05 17:50:45,897 - INFO -   VN servers: 62
-2026-12-05 17:50:45,897 - INFO -   SG servers: 350
-2026-12-05 17:50:45,898 - INFO -   SEA region: 178
-2026-12-05 17:50:45,898 - INFO -   ASIA region: 170
-2026-12-05 17:50:45,898 - INFO -   CDN (global): 488
-2026-12-05 17:50:45,898 - INFO -   Unknown: 5135
-2026-12-05 17:50:45,898 - INFO - 
+2026-12-06 02:02:42,409 - INFO - --------------------------------------------------------------------------------
+2026-12-06 02:02:42,409 - INFO -   VN servers: 7
+2026-12-06 02:02:42,409 - INFO -   SG servers: 81
+2026-12-06 02:02:42,409 - INFO -   SEA region: 3
+2026-12-06 02:02:42,409 - INFO -   ASIA region: 76
+2026-12-06 02:02:42,409 - INFO -   CDN (global): 131
+2026-12-06 02:02:42,409 - INFO -   Unknown: 1210
+2026-12-06 02:02:42,410 - INFO - 
 📊 CONFIDENCE LEVELS:
-2026-12-05 17:50:45,898 - INFO -   High (≥80%): 1223
-2026-12-05 17:50:45,898 - INFO -   Medium (60-79%): 24
-2026-12-05 17:50:45,898 - INFO -   Low (<60%): 5263
-2026-12-05 17:50:45,899 - INFO - 
+2026-12-06 02:02:42,410 - INFO -   High (≥80%): 292
+2026-12-06 02:02:42,410 - INFO -   Medium (60-79%): 6
+2026-12-06 02:02:42,410 - INFO -   Low (<60%): 1212
+2026-12-06 02:02:42,410 - INFO - 
 ✨ SMART FINDS PREVIEW (Global content on SEA servers):
-2026-12-05 17:50:45,899 - INFO -   → 9X Jhakaas (1080p) | Server: SG (confidence: 95%)
-2026-12-05 17:50:45,899 - INFO -   → 9X Tashan (1080p) | Server: SG (confidence: 95%)
-2026-12-05 17:50:45,899 - INFO -   → Adhyatm TV (720p) | Server: SEA (confidence: 90%)
-2026-12-05 17:50:45,899 - INFO -   → Al Hayat TV (720p) | Server: SG (confidence: 95%)
-2026-12-05 17:50:45,899 - INFO -   → Aniplus Asia (720p) [Geo-blocked] | Server: SG (confidence: 95%)
-2026-12-05 17:50:45,899 - INFO - 
+2026-12-06 02:02:42,410 - INFO -   → 10 Bold | Server: SG (confidence: 95%)
+2026-12-06 02:02:42,410 - INFO -   → LÉquipe  | Server: SG (confidence: 95%)
+2026-12-06 02:02:42,410 - INFO -   → CGTN Français | Server: VN (confidence: 100%)
+2026-12-06 02:02:42,410 - INFO -   → Das Erste  | Server: SG (confidence: 95%)
+2026-12-06 02:02:42,410 - INFO -   → NDR Hamburg  | Server: SG (confidence: 95%)
+2026-12-06 02:02:42,410 - INFO - 
 [2/3] CHECKING CHANNEL AVAILABILITY
-2026-12-05 17:50:45,899 - INFO - --------------------------------------------------------------------------------
-2026-12-05 17:51:06,698 - INFO - Progress: 450/6510 | Working: 336
-2026-12-05 17:51:27,699 - INFO - Progress: 900/6510 | Working: 637
-2026-12-05 17:51:48,698 - INFO - Progress: 1350/6510 | Working: 941
-2026-12-05 17:52:09,699 - INFO - Progress: 1800/6510 | Working: 1270
-2026-12-05 17:52:30,698 - INFO - Progress: 2250/6510 | Working: 1580
-2026-12-05 17:52:51,699 - INFO - Progress: 2700/6510 | Working: 1863
-2026-12-05 17:53:12,699 - INFO - Progress: 3150/6510 | Working: 2165
-2026-12-05 17:53:33,699 - INFO - Progress: 3600/6510 | Working: 2488
-2026-12-05 17:53:54,699 - INFO - Progress: 4050/6510 | Working: 2826
-2026-12-05 17:54:15,699 - INFO - Progress: 4500/6510 | Working: 3213
-2026-12-05 17:54:36,699 - INFO - Progress: 4950/6510 | Working: 3515
-2026-12-05 17:54:57,700 - INFO - Progress: 5400/6510 | Working: 3822
-2026-12-05 17:55:18,699 - INFO - Progress: 5850/6510 | Working: 4117
-2026-12-05 17:55:39,699 - INFO - Progress: 6300/6510 | Working: 4421
-2026-12-05 17:55:53,701 - INFO - Progress: 6510/6510 | Working: 4583
-2026-12-05 17:55:53,707 - INFO - 
+2026-12-06 02:02:42,410 - INFO - --------------------------------------------------------------------------------
+2026-12-06 02:03:00,116 - INFO - Progress: 450/1510 | Working: 270
+2026-12-06 02:03:20,327 - INFO - Progress: 900/1510 | Working: 567
+2026-12-06 02:03:41,326 - INFO - Progress: 1350/1510 | Working: 826
+2026-12-06 02:03:43,368 - INFO - Progress: 1510/1510 | Working: 859
+2026-12-06 02:03:43,379 - INFO - 
 [3/3] FILTERING & GENERATING OUTPUT
-2026-12-05 17:55:53,707 - INFO - --------------------------------------------------------------------------------
-2026-12-05 17:55:53,707 - INFO - Starting SMART geo-filtering on 6510 channels...
-2026-12-05 17:55:53,707 - INFO - Working channels: 4583/6510
-2026-12-05 17:55:53,708 - INFO - After quality filter: 4583/4583
-2026-12-05 17:55:53,708 - INFO - Fast enough: 4554/4583
-2026-12-05 17:55:53,709 - INFO - After URL dedup: 4554
-2026-12-05 17:55:53,721 - INFO - Final channels: 4524
-2026-12-05 17:55:53,721 - INFO -   └─ VN: 30 | SG: 273 | SEA: 118 | ASIA: 122 | CDN: 367
-2026-12-05 17:55:53,721 - INFO -   └─ High confidence (≥80%): 894/4524
-2026-12-05 17:55:53,721 - INFO -   └─ ✨ SMART FINDS: 86 Global channels on SEA servers!
-2026-12-05 17:55:53,721 - INFO - Generating SMART geo-optimized M3U playlist...
-2026-12-05 17:55:53,734 - INFO - 
+2026-12-06 02:03:43,380 - INFO - --------------------------------------------------------------------------------
+2026-12-06 02:03:43,380 - INFO - Starting SMART geo-filtering on 1510 channels...
+2026-12-06 02:03:43,380 - INFO - Working channels: 859/1510
+2026-12-06 02:03:43,380 - INFO - After quality filter: 859/859
+2026-12-06 02:03:43,380 - INFO - Fast enough: 857/859
+2026-12-06 02:03:43,380 - INFO - After URL dedup: 847
+2026-12-06 02:03:43,382 - INFO - Final channels: 829
+2026-12-06 02:03:43,382 - INFO -   └─ VN: 7 | SG: 55 | SEA: 1 | ASIA: 63 | CDN: 64
+2026-12-06 02:03:43,382 - INFO -   └─ High confidence (≥80%): 185/829
+2026-12-06 02:03:43,382 - INFO -   └─ ✨ SMART FINDS: 16 Global channels on SEA servers!
+2026-12-06 02:03:43,382 - INFO - Generating SMART geo-optimized M3U playlist...
+2026-12-06 02:03:43,385 - INFO - 
 ================================================================================
-2026-12-05 17:55:53,734 - INFO - ✓✓✓ SUCCESS! Generated 4524 SMART GEO-OPTIMIZED channels
-2026-12-05 17:55:53,734 - INFO - ================================================================================
-2026-12-05 17:55:53,734 - INFO - SMART DETECTION SUMMARY:
-2026-12-05 17:55:53,735 - INFO -   Server Distribution:
-2026-12-05 17:55:53,735 - INFO -     → VN servers: 30
-2026-12-05 17:55:53,735 - INFO -     → SG servers: 273
-2026-12-05 17:55:53,735 - INFO -     → SEA region: 118
-2026-12-05 17:55:53,735 - INFO -     → ASIA region: 122
-2026-12-05 17:55:53,735 - INFO -     → CDN global: 367
-2026-12-05 17:55:53,735 - INFO -   High confidence detections: 894/4524 (19%)
-2026-12-05 17:55:53,736 - INFO -   ✨ SMART FINDS: 86 USA/Global channels on SEA servers!
-2026-12-05 17:55:53,736 - INFO - 
-2026-12-05 17:55:53,736 - INFO - Execution time: 16m 42s
-2026-12-05 17:55:53,736 - INFO - Playlist saved to: playlist.m3u
-2026-12-05 17:55:53,736 - INFO - ================================================================================
-2026-12-05 17:55:53,736 - INFO - ✓ Detection works from ANY GitHub Actions location (US/EU/Asia)
-2026-12-05 17:55:53,736 - INFO - ✓ Optimized for Vietnam users based on server geo-location
-2026-12-05 17:55:53,736 - INFO - ================================================================================
+2026-12-06 02:03:43,385 - INFO - ✓✓✓ SUCCESS! Generated 829 SMART GEO-OPTIMIZED channels
+2026-12-06 02:03:43,385 - INFO - ================================================================================
+2026-12-06 02:03:43,385 - INFO - SMART DETECTION SUMMARY:
+2026-12-06 02:03:43,385 - INFO -   Server Distribution:
+2026-12-06 02:03:43,385 - INFO -     → VN servers: 7
+2026-12-06 02:03:43,385 - INFO -     → SG servers: 55
+2026-12-06 02:03:43,385 - INFO -     → SEA region: 1
+2026-12-06 02:03:43,386 - INFO -     → ASIA region: 63
+2026-12-06 02:03:43,386 - INFO -     → CDN global: 64
+2026-12-06 02:03:43,386 - INFO -   High confidence detections: 185/829 (22%)
+2026-12-06 02:03:43,386 - INFO -   ✨ SMART FINDS: 16 USA/Global channels on SEA servers!
+2026-12-06 02:03:43,386 - INFO - 
+2026-12-06 02:03:43,386 - INFO - Execution time: 4m 21s
+2026-12-06 02:03:43,386 - INFO - Playlist saved to: playlist.m3u
+2026-12-06 02:03:43,386 - INFO - ================================================================================
+2026-12-06 02:03:43,386 - INFO - ✓ Detection works from ANY GitHub Actions location (US/EU/Asia)
+2026-12-06 02:03:43,386 - INFO - ✓ Optimized for Vietnam users based on server geo-location
+2026-12-06 02:03:43,386 - INFO - ================================================================================
